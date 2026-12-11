@@ -1,0 +1,6 @@
+# 개인 인사이트: 깃허브에 올리지 않음
+inbox/*
+!inbox/.gitkeep
+done/*
+!done/.gitkeep
+기록.md
