@@ -48,3 +48,13 @@ my-analysis-assistant/
 ## 개인정보
 
 `inbox/`, `done/`, `기록.md`는 `.gitignore`에 들어 있어서 **깃허브에 올라가지 않아.** 내 인사이트는 내 컴퓨터에만 남아. 캡처는 꼭 `inbox/` 안에만 넣어.
+
+## 라이선스
+
+[CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.ko) (저작자표시-변경금지)
+
+- 원본 그대로 쓰고 공유하는 건 자유야
+- 쓰거나 공유할 때는 출처(minsol7129-has)를 밝혀줘
+- 고친 버전을 다른 사람한테 공유하거나 배포하는 건 안 돼
+
+자세한 내용은 [LICENSE](LICENSE) 파일을 봐.
